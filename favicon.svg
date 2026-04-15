@@ -1,0 +1,25 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="32" cy="32" r="32" fill="#0a0e1a"/>
+
+  <!-- Outer ring (sensor sweep) -->
+  <circle cx="32" cy="32" r="26" stroke="#0066ff" stroke-width="2" fill="none" opacity="0.5"/>
+
+  <!-- LiDAR-style rays -->
+  <line x1="32" y1="8" x2="32" y2="16" stroke="#00d4ff" stroke-width="2"/>
+  <line x1="50" y1="14" x2="45" y2="19" stroke="#00d4ff" stroke-width="2"/>
+  <line x1="56" y1="32" x2="48" y2="32" stroke="#00d4ff" stroke-width="2"/>
+  <line x1="50" y1="50" x2="45" y2="45" stroke="#00d4ff" stroke-width="2"/>
+  <line x1="32" y1="56" x2="32" y2="48" stroke="#00d4ff" stroke-width="2"/>
+  <line x1="14" y1="50" x2="19" y2="45" stroke="#00d4ff" stroke-width="2"/>
+  <line x1="8" y1="32" x2="16" y2="32" stroke="#00d4ff" stroke-width="2"/>
+  <line x1="14" y1="14" x2="19" y2="19" stroke="#00d4ff" stroke-width="2"/>
+
+  <!-- Central vehicle icon -->
+  <rect x="26" y="24" width="12" height="16" rx="2" fill="#0066ff"/>
+  <rect x="27" y="26" width="10" height="6" rx="1" fill="#00d4ff" opacity="0.8"/>
+
+  <!-- Trajectory prediction line -->
+  <path d="M 32 40 Q 32 48 38 52" stroke="#00ff88" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <circle cx="38" cy="52" r="2" fill="#00ff88"/>
+</svg>
